@@ -1,5 +1,7 @@
 # png-squeeze-01-run-20261127
 
+[![make.fun](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+
 make.fun bounty entry: squeeze 1280x720 screenshots into the smallest PNG.
 
 `main.ts` (Node 22, no dependencies) reads `/input/<id>/image.png` and writes
